@@ -1,5 +1,5 @@
 ## Optimized jpeg (intra predictor + quadtree) code to make a lot of comparasions possible fast enough
-Does comparasions of quadtree + intra prediction and only quadtree.
+Does comparasions of <quadtree + intra prediction> and <only quadtree>.
 
 ### Test image 1
 
